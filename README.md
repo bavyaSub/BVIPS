@@ -38,3 +38,5 @@ BVIPS (Bronchiectasis Vascular Inflammatory Potential Score) Calculation
         ↓
         
 Visualization
+
+
