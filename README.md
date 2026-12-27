@@ -8,6 +8,7 @@ Public Dataset (Not included in the repository)
 • Shotgun metagenomic sequencing
 
 • Non-CF bronchiectasis sputum microbiome  
+
 **Methodological Note:** All scoring thresholds and species-level weights (top 50 species) were fixed prior to clustering using published literature estimates, and dysbiosis baselines were benchmarked against the available healthy control cohort (n = 8 vs. n = 105 bronchiectasis samples in PRJEB65368).
 
 Workflow:
